@@ -6,7 +6,6 @@ set fish_greeting
 
 alias ls="eza --icons"
 alias rebar="pkill waybar && hyprctl dispatch exec waybar"
-alias cat="bat"
 
 
 function !!

@@ -21,31 +21,34 @@ tooltip {
 }
 
 #workspaces {
-    margin: 1px 0;
+    all: unset;
+    margin: 0px 0;
+    padding-left: 2px;
+    min-height: 0;
 }
-
 #workspaces button {
-    color: @foreground;
-    border: none;
-    padding: 0 5px;
+    all: unset;
+    min-height: 0;
+    padding-left: 4px;
+    padding-right: 4px;
+    border-left: 0px solid transparent;
+    border-right: 0px solid transparent;
+    border-top: 0px solid transparent;
+    border-bottom: 2px solid transparent;
 }
-#workspaces button:hover {
-    color: @pink;
-    transition: none;
-    border-bottom: 1px solid @pink;
-    padding: 0 8px;
-}
-
 #workspaces button.active {
-    color: @pink;
-    border: 2px solid @pink;
-    padding: 0 8px;
-    margin: 0 2px;
+    all: unset;
+    min-height: 0;
+    padding-left: 4px;
+    padding-right: 4px;
+    border-left: 0px solid #d43b0f;
+    border-right: 0px solid #d43b0f;
+    border-top: 0px solid black;
+    border-bottom: 2px solid #d43b0f;
 }
 
-#workspaces button.urgent {
-    background-color: @red;
-    padding: 0 8px;
+#window {
+    margin-left: 20px;
 }
 
 #custom-power,
